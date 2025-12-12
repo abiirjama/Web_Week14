@@ -11,6 +11,7 @@ const wyrAnswer2 = ref("")
 // Will store the user’s selection
 const userSelection = ref("")
 
+
 // When component is loaded, this callback function will be called
 onMounted(() => {
   //get a random question from the api
